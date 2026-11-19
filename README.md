@@ -2,7 +2,9 @@
 > The plugin allows you to load third-party plugins and interact with the LUA language environment directly in the game using the in-game overlay.
 
 # How use?
-> Download 'xinput1_3.dll' and place into game directory
+> Install [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)
+
+> Download and place into /plugins folder
 
 # Content Replacer
 > The plugin allows you to replace game content by specifying what content and what to replace it with. For more details, see the scripthook\mods\replacer\replacer.cfg config.
